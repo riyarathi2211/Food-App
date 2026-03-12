@@ -1,0 +1,39 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "THIS IS MY APP",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel food.html",
+    "build": "parcel build food.html",
+    "test": "jest",
+    "watch-test": "jest --watchAll"
+  },
+  "author": "Riya",
+  "license": "ISC",
+  "dependencies": {
+    "-": "^0.0.1",
+    "@reduxjs/toolkit": "^2.11.2",
+    "D": "^1.0.0",
+    "parcel": "^2.15.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-redux": "^9.2.0",
+    "react-router": "^6.30.1",
+    "react-router-dom": "^6.30.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.1",
+    "autoprefixer": "^10.4.23",
+    "babel-jest": "^30.2.0",
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17"
+  }
+}
